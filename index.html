@@ -9,43 +9,31 @@
 
 <style>
 :root{
-  --bg:#090f1c;
-  --panel:#111c2e;
-  --panel2:#17243a;
-  --line:#263750;
-  --text:#edf4ff;
-  --muted:#8da1bc;
-  --blue:#398bff;
-  --cyan:#23d4d9;
-  --green:#18cf91;
-  --red:#ff657c;
+ --bg:#090f1c;--panel:#111c2e;--panel2:#17243a;
+ --line:#263750;--text:#edf4ff;--muted:#8da1bc;
+ --blue:#398bff;--cyan:#23d4d9;
+ --green:#18cf91;--red:#ff657c;
 }
 *{box-sizing:border-box}
-body{
- margin:0;background:var(--bg);color:var(--text);
- font-family:Arial,sans-serif;
-}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif}
 button,input,select{font:inherit}
 button{cursor:pointer}
-.app{max-width:1400px;margin:auto;min-height:100vh}
+.app{max-width:1400px;margin:auto;min-height:100vh;display:none}
 header{
  display:flex;align-items:center;justify-content:space-between;
- padding:17px 20px;border-bottom:1px solid var(--line);
- position:sticky;top:0;background:#090f1cf2;z-index:10;
+ padding:15px 20px;border-bottom:1px solid var(--line);
+ position:sticky;top:0;background:#090f1cf2;z-index:10;gap:10px
 }
 .logo{font-size:25px;font-weight:900;letter-spacing:2px}
 .logo span{color:var(--cyan)}
 .sub{font-size:10px;color:var(--muted);letter-spacing:1px;margin-top:4px}
 .status{font-size:11px;color:var(--green);background:#12352f;padding:7px 10px;border-radius:20px}
 .layout{display:flex;min-height:calc(100vh - 65px)}
-.sidebar{
- width:205px;padding:18px 12px;border-right:1px solid var(--line);
- flex-shrink:0;
-}
+.sidebar{width:205px;padding:18px 12px;border-right:1px solid var(--line);flex-shrink:0}
 .nav{
  display:flex;gap:12px;align-items:center;width:100%;
  background:none;color:var(--muted);border:0;padding:13px;
- border-radius:11px;text-align:left;margin:4px 0;
+ border-radius:11px;text-align:left;margin:4px 0
 }
 .nav.active,.nav:hover{background:#1a3150;color:white}
 main{padding:22px;flex:1;min-width:0}
@@ -55,44 +43,31 @@ main{padding:22px;flex:1;min-width:0}
 h1{font-size:24px;margin:0 0 7px}
 h2{font-size:17px;margin:0 0 15px}
 p{color:var(--muted);font-size:13px;line-height:1.5}
-.muted{color:var(--muted)}
 .small{font-size:11px;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin:20px 0}
-.card{
- background:var(--panel);border:1px solid var(--line);
- padding:17px;border-radius:15px;min-width:0;
-}
+.card{background:var(--panel);border:1px solid var(--line);padding:17px;border-radius:15px;min-width:0}
 .metric{font-size:25px;font-weight:bold;margin:12px 0 5px}
 .green{color:var(--green)}.red{color:var(--red)}.cyan{color:var(--cyan)}
-.blue{color:var(--blue)}
 .row{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .section{margin-top:24px}
 .table{width:100%;border-collapse:collapse;font-size:13px}
 .table th,.table td{padding:13px 9px;border-bottom:1px solid var(--line);text-align:left}
 .table th{color:var(--muted);font-size:11px}
 .scroll{overflow-x:auto}
-.btn{
- border:0;border-radius:9px;padding:10px 14px;
- background:var(--blue);color:white;font-weight:bold;
-}
+.btn{border:0;border-radius:9px;padding:10px 14px;background:var(--blue);color:white;font-weight:bold}
 .btn.secondary{background:var(--panel2);border:1px solid var(--line)}
-.btn.success{background:#087c60}
 .btn.danger{background:#8d3044}
 .btn:active{transform:scale(.97)}
 .pill{font-size:10px;padding:5px 8px;border-radius:20px;background:#193b55;color:var(--cyan)}
 input,select{
  background:#0b1628;color:white;border:1px solid var(--line);
- border-radius:9px;padding:11px;width:100%;outline:none;
+ border-radius:9px;padding:11px;width:100%;outline:none
 }
 input:focus,select:focus{border-color:var(--cyan)}
 .field{margin:13px 0}
 .field label{display:block;font-size:12px;color:var(--muted);margin-bottom:7px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.three{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.asset{
- display:flex;align-items:center;justify-content:space-between;
- padding:13px 0;border-bottom:1px solid var(--line);
-}
+.asset{display:flex;align-items:center;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line);gap:10px}
 .asset:last-child{border:0}
 .check{width:auto;accent-color:var(--cyan);transform:scale(1.2)}
 .switchrow{display:flex;align-items:center;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line)}
@@ -103,7 +78,7 @@ input:focus,select:focus{border-color:var(--cyan)}
 .bottom{
  display:none;position:fixed;bottom:0;left:0;right:0;
  background:#101a2b;border-top:1px solid var(--line);
- z-index:20;justify-content:space-around;padding:8px 2px;
+ z-index:20;justify-content:space-around;padding:8px 2px
 }
 .bottom button{background:none;border:0;color:var(--muted);font-size:10px;padding:5px}
 .bottom button.active{color:var(--cyan)}
@@ -111,29 +86,78 @@ input:focus,select:focus{border-color:var(--cyan)}
 .notice{background:#132b40;border:1px solid #20516b;padding:13px;border-radius:11px;color:#b9e7f5;font-size:12px;line-height:1.5}
 .empty{padding:24px;text-align:center;color:var(--muted)}
 footer{text-align:center;color:#60738c;font-size:10px;padding:25px}
+#authScreen{
+ min-height:100vh;display:flex;align-items:center;
+ justify-content:center;padding:20px;background:var(--bg)
+}
+.authCard{
+ width:100%;max-width:410px;padding:26px;
+ background:var(--panel);border:1px solid var(--line);border-radius:18px
+}
+.authCard .logo{text-align:center}
+.authCard .sub{text-align:center;margin-bottom:25px}
+.authCard h2{text-align:center;margin-bottom:8px}
+.authCard .field{margin:15px 0}
+.authBtn{width:100%;margin-top:12px;padding:13px}
+.authMessage{font-size:12px;color:var(--red);min-height:18px;margin-top:12px;line-height:1.5}
+.authNote{font-size:11px;color:var(--muted);text-align:center;margin-top:15px}
+#userEmail{font-size:11px;color:var(--muted);max-width:150px;overflow:hidden;text-overflow:ellipsis}
 @media(max-width:800px){
  .sidebar{display:none}
  .bottom{display:flex}
  main{padding:18px 13px 90px}
  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
- .card{padding:13px}
- .metric{font-size:21px}
+ .card{padding:13px}.metric{font-size:21px}
  .table{min-width:510px}
  header{padding:14px}
  .two{grid-template-columns:1fr 1fr}
 }
-@media(min-width:801px){.layout{min-height:calc(100vh - 65px)}}
 </style>
 </head>
 
 <body>
-<div class="app">
+
+<!-- LOGIN SCREEN -->
+<div id="authScreen">
+ <div class="authCard">
+  <div class="logo">SUN<span>O</span>FX</div>
+  <div class="sub">SMART STRATEGY. INSTANT ALERTS.</div>
+
+  <h2 id="authTitle">Welcome Back</h2>
+  <p id="authSubtitle" style="text-align:center">Login to your trading dashboard.</p>
+
+  <div class="field">
+   <label>Email Address</label>
+   <input type="email" id="authEmail" placeholder="Enter email" autocomplete="email">
+  </div>
+
+  <div class="field">
+   <label>Password</label>
+   <input type="password" id="authPassword" placeholder="Enter password" autocomplete="current-password">
+  </div>
+
+  <button class="btn authBtn" id="authSubmit" onclick="handleAuth()">Login</button>
+  <button class="btn secondary authBtn" onclick="googleLogin()">Continue with Google</button>
+  <button class="btn secondary authBtn" id="modeButton" onclick="toggleAuthMode()">Create New Account</button>
+  <button class="btn secondary authBtn" id="forgotButton" onclick="forgotPassword()">Forgot Password?</button>
+
+  <div id="authMessage" class="authMessage"></div>
+  <div class="authNote">Secure account access powered by Firebase.</div>
+ </div>
+</div>
+
+<!-- MAIN APPLICATION -->
+<div class="app" id="mainApp">
+
 <header>
  <div>
   <div class="logo">SUN<span>O</span>FX</div>
   <div class="sub">SMART STRATEGY. INSTANT ALERTS.</div>
  </div>
- <div class="status">● DEMO MODE</div>
+ <div style="text-align:right">
+  <div class="status">● ACCOUNT CONNECTED</div>
+  <div id="userEmail"></div>
+ </div>
 </header>
 
 <div class="layout">
@@ -148,44 +172,21 @@ footer{text-align:center;color:#60738c;font-size:10px;padding:25px}
 
 <main>
 
-<!-- DASHBOARD -->
 <section class="page active" id="dashboard">
  <div class="row">
-  <div>
-   <h1>Dashboard</h1>
-   <p>Your trading intelligence overview.</p>
-  </div>
-  <span class="pill">V1.0 PREVIEW</span>
+  <div><h1>Dashboard</h1><p>Your trading intelligence overview.</p></div>
+  <span class="pill">V1.1</span>
  </div>
 
  <div class="grid">
-  <div class="card">
-   <div class="small">Markets</div>
-   <div class="metric">03</div>
-   <div class="small">Asset categories</div>
-  </div>
-  <div class="card">
-   <div class="small">Strategies</div>
-   <div class="metric cyan" id="strategyCount">00</div>
-   <div class="small">Selected strategies</div>
-  </div>
-  <div class="card">
-   <div class="small">Paper Balance</div>
-   <div class="metric">$10,000</div>
-   <div class="small">Virtual account</div>
-  </div>
-  <div class="card">
-   <div class="small">Signals Today</div>
-   <div class="metric">00</div>
-   <div class="small">Demo environment</div>
-  </div>
+  <div class="card"><div class="small">Markets</div><div class="metric">03</div><div class="small">Asset categories</div></div>
+  <div class="card"><div class="small">Strategies</div><div class="metric cyan" id="strategyCount">00</div><div class="small">Selected strategies</div></div>
+  <div class="card"><div class="small">Paper Balance</div><div class="metric">$10,000</div><div class="small">Virtual account</div></div>
+  <div class="card"><div class="small">Signals Today</div><div class="metric">00</div><div class="small">Demo environment</div></div>
  </div>
 
  <div class="card">
-  <div class="row">
-   <h2>Market Categories</h2>
-   <button class="btn secondary" onclick="showPage('markets')">View all</button>
-  </div>
+  <div class="row"><h2>Market Categories</h2><button class="btn secondary" onclick="showPage('markets')">View all</button></div>
   <div class="asset"><div>💱 Forex</div><span class="pill">Currency pairs</span></div>
   <div class="asset"><div>🥇 Metals</div><span class="pill">Gold / Silver</span></div>
   <div class="asset"><div>₿ Crypto</div><span class="pill">Digital assets</span></div>
@@ -194,43 +195,33 @@ footer{text-align:center;color:#60738c;font-size:10px;padding:25px}
  <div class="section card">
   <h2>System Status</h2>
   <div class="asset"><span>Interface</span><span class="green">● Ready</span></div>
-  <div class="asset"><span>Firebase connection</span><span class="small">Not connected yet</span></div>
-  <div class="asset"><span>Live market feed</span><span class="small">Not connected yet</span></div>
+  <div class="asset"><span>Firebase Authentication</span><span class="green">● Connected</span></div>
+  <div class="asset"><span>Cloud Data Sync</span><span id="syncStatus" class="small">Checking...</span></div>
+  <div class="asset"><span>Live market feed</span><span class="small">Not connected</span></div>
   <div class="asset"><span>Auto execution</span><span class="small">Disabled</span></div>
  </div>
  <div class="notice section">Demo mode: Prices and trading results are not live. No real orders are placed.</div>
 </section>
 
-<!-- MARKETS -->
 <section class="page" id="markets">
- <h1>Markets</h1>
- <p>Select an instrument and configure its own strategy.</p>
+ <h1>Markets</h1><p>Select an instrument and configure its own strategy.</p>
  <div class="card">
-  <div class="field">
-   <label>Market category</label>
+  <div class="field"><label>Market category</label>
    <select id="category" onchange="renderMarkets()">
-    <option>Forex</option>
-    <option>Metals</option>
-    <option>Crypto</option>
+    <option>Forex</option><option>Metals</option><option>Crypto</option>
    </select>
   </div>
   <div id="marketList"></div>
  </div>
  <div class="card section" id="instrumentSettings">
-  <h2>Instrument Settings</h2>
-  <p>Select an instrument above to configure its strategy.</p>
+  <h2>Instrument Settings</h2><p>Select an instrument above to configure its strategy.</p>
  </div>
 </section>
 
-<!-- STRATEGIES -->
 <section class="page" id="strategies">
- <h1>Strategy Manager</h1>
- <p>Choose strategies for each trading instrument.</p>
+ <h1>Strategy Manager</h1><p>Choose strategies for each trading instrument.</p>
  <div class="card">
-  <div class="field">
-   <label>Select instrument</label>
-   <select id="strategyAsset" onchange="loadStrategies()"></select>
-  </div>
+  <div class="field"><label>Select instrument</label><select id="strategyAsset" onchange="loadStrategies()"></select></div>
   <div id="strategyOptions"></div>
   <button class="btn" onclick="saveStrategies()">Save Strategies</button>
  </div>
@@ -240,22 +231,13 @@ footer{text-align:center;color:#60738c;font-size:10px;padding:25px}
  </div>
 </section>
 
-<!-- SIGNALS -->
 <section class="page" id="signals">
- <h1>Signals & Notifications</h1>
- <p>Control how SUNOFX notifies you.</p>
+ <h1>Signals & Notifications</h1><p>Control how SUNOFX notifies you.</p>
  <div class="card">
   <h2>Notification Mode</h2>
-  <div class="switchrow">
-   <div><b>Individual Alerts</b><div class="small">Separate alert for each strategy</div></div>
-   <input class="switch" type="checkbox" id="individual" checked>
-  </div>
-  <div class="switchrow">
-   <div><b>Combined Alerts</b><div class="small">Alert when selected confirmations match</div></div>
-   <input class="switch" type="checkbox" id="combined" checked>
-  </div>
-  <div class="field">
-   <label>Combined confirmation requirement</label>
+  <div class="switchrow"><div><b>Individual Alerts</b><div class="small">Separate alert for each strategy</div></div><input class="switch" type="checkbox" id="individual" checked></div>
+  <div class="switchrow"><div><b>Combined Alerts</b><div class="small">Alert when selected confirmations match</div></div><input class="switch" type="checkbox" id="combined" checked></div>
+  <div class="field"><label>Combined confirmation requirement</label>
    <select id="confirmation">
     <option value="all">All selected strategies must agree</option>
     <option value="majority">Majority of selected strategies</option>
@@ -264,79 +246,52 @@ footer{text-align:center;color:#60738c;font-size:10px;padding:25px}
   </div>
   <button class="btn" onclick="saveNotifications()">Save Notification Settings</button>
  </div>
- <div class="card section">
-  <h2>Signal History</h2>
-  <div class="empty">No signals yet.<br>Live signal engine will be connected later.</div>
- </div>
+ <div class="card section"><h2>Signal History</h2><div class="empty">No signals yet.<br>Live signal engine will be connected later.</div></div>
 </section>
 
-<!-- PAPER TRADING -->
 <section class="page" id="paper">
- <h1>Paper Trading</h1>
- <p>Practice with virtual money, without risking real funds.</p>
+ <h1>Paper Trading</h1><p>Practice with virtual money, without risking real funds.</p>
  <div class="grid">
-  <div class="card">
-   <div class="small">Virtual Balance</div>
-   <div class="metric">$10,000</div>
-  </div>
-  <div class="card">
-   <div class="small">Open Positions</div>
-   <div class="metric" id="openCount">0</div>
-  </div>
+  <div class="card"><div class="small">Virtual Balance</div><div class="metric">$10,000</div></div>
+  <div class="card"><div class="small">Open Positions</div><div class="metric" id="openCount">0</div></div>
  </div>
  <div class="card">
   <h2>Paper Trade Entry</h2>
-  <div class="field">
-   <label>Instrument</label>
-   <select id="paperAsset"></select>
-  </div>
+  <div class="field"><label>Instrument</label><select id="paperAsset"></select></div>
   <div class="two">
-   <div class="field">
-    <label>Direction</label>
-    <select id="direction"><option>BUY</option><option>SELL</option></select>
-   </div>
-   <div class="field">
-    <label>Entry price (demo)</label>
-    <input type="number" id="entry" placeholder="Enter price">
-   </div>
-   <div class="field">
-    <label>Stop Loss</label>
-    <input type="number" id="sl" placeholder="SL price">
-   </div>
-   <div class="field">
-    <label>Take Profit</label>
-    <input type="number" id="tp" placeholder="TP price">
-   </div>
+   <div class="field"><label>Direction</label><select id="direction"><option>BUY</option><option>SELL</option></select></div>
+   <div class="field"><label>Entry price (demo)</label><input type="number" id="entry" placeholder="Enter price"></div>
+   <div class="field"><label>Stop Loss</label><input type="number" id="sl" placeholder="SL price"></div>
+   <div class="field"><label>Take Profit</label><input type="number" id="tp" placeholder="TP price"></div>
   </div>
   <button class="btn" onclick="addPaperTrade()">Add Paper Trade</button>
   <p class="small">Manual demo entries only. No real orders.</p>
  </div>
- <div class="card section">
-  <h2>Open Paper Positions</h2>
-  <div id="paperList" class="empty">No paper trades yet.</div>
- </div>
+ <div class="card section"><h2>Open Paper Positions</h2><div id="paperList" class="empty">No paper trades yet.</div></div>
 </section>
 
-<!-- SETTINGS -->
 <section class="page" id="settings">
- <h1>Settings</h1>
- <p>Personalise your SUNOFX experience.</p>
+ <h1>Settings</h1><p>Manage your SUNOFX account.</p>
  <div class="card">
   <h2>Application</h2>
   <div class="asset"><span>App Name</span><b>SUNOFX</b></div>
-  <div class="asset"><span>Version</span><b>1.0 Preview</b></div>
+  <div class="asset"><span>Version</span><b>1.1</b></div>
   <div class="asset"><span>Theme</span><b>Midnight Dark</b></div>
-  <div class="asset"><span>Account</span><b>Not connected</b></div>
+  <div class="asset"><span>Signed in as</span><b id="settingsEmail" style="font-size:11px;overflow-wrap:anywhere"></b></div>
+  <button class="btn danger" style="margin-top:18px" onclick="logout()">Logout</button>
  </div>
  <div class="card section">
-  <h2>Future Features</h2>
-  <div class="asset"><span>Firebase Login</span><span class="pill">Planned</span></div>
-  <div class="asset"><span>Push Notifications</span><span class="pill">Planned</span></div>
-  <div class="asset"><span>Live Market Feed</span><span class="pill">Planned</span></div>
+  <h2>System Features</h2>
+  <div class="asset"><span>Firebase Login</span><span class="pill">Connected</span></div>
+  <div class="asset"><span>Cloud Data Sync</span><span class="pill">Enabled</span></div>
+  <div class="asset"><span>Push Notifications</span><span class="pill">Not connected</span></div>
+  <div class="asset"><span>Live Market Feed</span><span class="pill">Not connected</span></div>
   <div class="asset"><span>Automatic Execution</span><span class="pill">Future</span></div>
  </div>
  <div class="card section">
-  <button class="btn secondary" onclick="resetDemo()">Reset Local Demo Data</button>
+  <h2>Local Demo Data</h2>
+  <p>Reset the current account's saved settings and paper trades.</p>
+  <button class="btn secondary" onclick="resetDemo()">Reset My Demo Data</button>
  </div>
 </section>
 
@@ -355,168 +310,449 @@ footer{text-align:center;color:#60738c;font-size:10px;padding:25px}
 <footer>SUNOFX © 2026 · SMART STRATEGY. INSTANT ALERTS.</footer>
 </div>
 
+<!-- Firebase SDK -->
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+
 <script>
+// YOUR SUNOFX FIREBASE PROJECT
+const firebaseConfig = {
+ apiKey: "AIzaSyDKBZLWDfFZF5iU_7T24TRgw_AcHNoU914",
+ authDomain: "sunofx-ce2dd.firebaseapp.com",
+ projectId: "sunofx-ce2dd",
+ storageBucket: "sunofx-ce2dd.firebasestorage.app",
+ messagingSenderId: "429693795032",
+ appId: "1:429693795032:web:7744a779ed9654378ab5ad"
+};
+
+let auth,db,currentUser=null;
+let authMode="login";
+let cloudReady=false;
+let saveTimer=null;
+
 const instruments={
  Forex:["EURUSD","GBPUSD","USDJPY","AUDUSD","USDCAD","NZDUSD","USDCHF"],
  Metals:["XAUUSD","XAGUSD","XPTUSD"],
  Crypto:["BTCUSD","ETHUSD","SOLUSD","XRPUSD"]
 };
+
 const strategies=[
  "SMC","FVG","Order Blocks","Liquidity Sweep",
- "BOS / CHoCH","EMA","RSI","Price Action",
- "Breakout","Volume"
+ "BOS / CHoCH","EMA","RSI","Price Action","Breakout","Volume"
 ];
-let configs=JSON.parse(localStorage.getItem("sunofxConfigs")||"{}");
-let trades=JSON.parse(localStorage.getItem("sunofxPaper")||"[]");
+
+let configs={};
+let trades=[];
+let notifications={
+ individual:true,combined:true,confirmation:"all"
+};
 let selectedAsset="XAUUSD";
 
-function allAssets(){return Object.values(instruments).flat()}
-function categoryOf(asset){
- return Object.keys(instruments).find(k=>instruments[k].includes(asset));
+function showAuthMessage(message,isError=true){
+ const el=document.getElementById("authMessage");
+ el.style.color=isError?"var(--red)":"var(--green)";
+ el.textContent=message;
 }
+
+function toggleAuthMode(){
+ authMode=authMode==="login"?"signup":"login";
+ document.getElementById("authTitle").textContent=
+  authMode==="login"?"Welcome Back":"Create Account";
+ document.getElementById("authSubtitle").textContent=
+  authMode==="login"?"Login to your trading dashboard.":"Create your SUNOFX account.";
+ document.getElementById("authSubmit").textContent=
+  authMode==="login"?"Login":"Create Account";
+ document.getElementById("modeButton").textContent=
+  authMode==="login"?"Create New Account":"Back to Login";
+ document.getElementById("authPassword").autocomplete=
+  authMode==="login"?"current-password":"new-password";
+ showAuthMessage("");
+}
+
+function friendlyError(error){
+ const messages={
+  "auth/invalid-email":"Please enter a valid email address.",
+  "auth/user-not-found":"No account found with this email.",
+  "auth/wrong-password":"Incorrect password.",
+  "auth/invalid-credential":"Email or password is incorrect.",
+  "auth/email-already-in-use":"This email is already registered. Please login.",
+  "auth/weak-password":"Password must be at least 6 characters.",
+  "auth/too-many-requests":"Too many attempts. Please try again later.",
+  "auth/network-request-failed":"Network error. Check your internet.",
+  "auth/popup-blocked":"Google login popup was blocked. Try again.",
+  "auth/operation-not-allowed":"This login method is not enabled in Firebase.",
+  "auth/unauthorized-domain":"Website domain is not authorized in Firebase.",
+  "auth/account-exists-with-different-credential":"This email uses another login method."
+ };
+ return messages[error.code]||error.message||"Something went wrong. Please try again.";
+}
+
+async function handleAuth(){
+ const email=document.getElementById("authEmail").value.trim();
+ const password=document.getElementById("authPassword").value;
+
+ if(!email||!password){
+  showAuthMessage("Enter your email and password.");
+  return;
+ }
+ if(password.length<6){
+  showAuthMessage("Password must contain at least 6 characters.");
+  return;
+ }
+
+ const button=document.getElementById("authSubmit");
+ button.disabled=true;
+ button.textContent="Please wait...";
+ showAuthMessage("Connecting securely...",false);
+
+ try{
+  if(authMode==="signup"){
+   await auth.createUserWithEmailAndPassword(email,password);
+  }else{
+   await auth.signInWithEmailAndPassword(email,password);
+  }
+ }catch(error){
+  showAuthMessage(friendlyError(error));
+  button.disabled=false;
+  button.textContent=authMode==="login"?"Login":"Create Account";
+ }
+}
+
+async function googleLogin(){
+ try{
+  showAuthMessage("Opening Google sign-in...",false);
+  const provider=new firebase.auth.GoogleAuthProvider();
+  await auth.signInWithRedirect(provider);
+ }catch(error){
+  showAuthMessage(friendlyError(error));
+ }
+}
+
+async function forgotPassword(){
+ const email=document.getElementById("authEmail").value.trim();
+ if(!email){
+  showAuthMessage("Enter your email first.");
+  return;
+ }
+ try{
+  await auth.sendPasswordResetEmail(email);
+  showAuthMessage("Password reset email sent. Check your inbox.",false);
+ }catch(error){
+  showAuthMessage(friendlyError(error));
+ }
+}
+
+async function logout(){
+ if(!confirm("Are you sure you want to logout?"))return;
+ try{await auth.signOut();}
+ catch(error){alert(friendlyError(error));}
+}
+
+// USER-SPECIFIC LOCAL STORAGE
+function storageKey(){
+ return currentUser?"sunofx_user_"+currentUser.uid:"";
+}
+
+function loadLocalData(){
+ const key=storageKey();
+ configs=JSON.parse(localStorage.getItem(key+"_configs")||"{}");
+ trades=JSON.parse(localStorage.getItem(key+"_paper")||"[]");
+ notifications=JSON.parse(localStorage.getItem(key+"_notifications")||
+  '{"individual":true,"combined":true,"confirmation":"all"}');
+}
+
+function saveLocalData(){
+ const key=storageKey();
+ if(!key)return;
+ localStorage.setItem(key+"_configs",JSON.stringify(configs));
+ localStorage.setItem(key+"_paper",JSON.stringify(trades));
+ localStorage.setItem(key+"_notifications",JSON.stringify(notifications));
+}
+
+// CLOUD DATA
+function userDataRef(){
+ return db.collection("users").doc(currentUser.uid)
+  .collection("sunofx").doc("data");
+}
+
+async function loadCloudData(){
+ document.getElementById("syncStatus").textContent="Loading...";
+ cloudReady=false;
+ loadLocalData();
+
+ try{
+  const snapshot=await userDataRef().get();
+  if(snapshot.exists){
+   const data=snapshot.data();
+   configs=data.configs||{};
+   trades=data.trades||[];
+   notifications=data.notifications||notifications;
+   saveLocalData();
+  }else{
+   // First login: initialize this user's cloud data
+   await userDataRef().set({
+    configs:configs,
+    trades:trades,
+    notifications:notifications,
+    updatedAt:firebase.firestore.FieldValue.serverTimestamp()
+   });
+  }
+  cloudReady=true;
+  document.getElementById("syncStatus").textContent="● Synced";
+  document.getElementById("syncStatus").className="green";
+ }catch(error){
+  console.error("Cloud sync error:",error);
+  document.getElementById("syncStatus").textContent="Offline / Sync error";
+  document.getElementById("syncStatus").className="red";
+  alert("Login successful, but cloud sync failed. Check Firestore rules and internet. Your local account data remains available.");
+ }
+
+ refreshApp();
+}
+
+function saveAll(){
+ if(!currentUser)return;
+ saveLocalData();
+ if(!cloudReady)return;
+
+ document.getElementById("syncStatus").textContent="Saving...";
+ clearTimeout(saveTimer);
+ saveTimer=setTimeout(async()=>{
+  try{
+   await userDataRef().set({
+    configs:configs,
+    trades:trades,
+    notifications:notifications,
+    updatedAt:firebase.firestore.FieldValue.serverTimestamp()
+   });
+   document.getElementById("syncStatus").textContent="● Synced";
+   document.getElementById("syncStatus").className="green";
+  }catch(error){
+   console.error("Save error:",error);
+   document.getElementById("syncStatus").textContent="Sync failed";
+   document.getElementById("syncStatus").className="red";
+  }
+ },700);
+}
+
+// APP NAVIGATION
 function showPage(id){
- document.querySelectorAll(".page").forEach(p=>p.classList.toggle("active",p.id===id));
- document.querySelectorAll("[data-page]").forEach(b=>b.classList.toggle("active",b.dataset.page===id));
+ document.querySelectorAll(".page").forEach(p=>
+  p.classList.toggle("active",p.id===id));
+ document.querySelectorAll("[data-page]").forEach(b=>
+  b.classList.toggle("active",b.dataset.page===id));
  if(id==="markets")renderMarkets();
  if(id==="strategies")loadStrategyAssets();
  if(id==="paper")renderPaper();
  window.scrollTo(0,0);
 }
-document.querySelectorAll("[data-page]").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
+
+document.querySelectorAll("[data-page]").forEach(b=>
+ b.addEventListener("click",()=>showPage(b.dataset.page)));
+
+function allAssets(){return Object.values(instruments).flat();}
 
 function renderMarkets(){
- let cat=document.getElementById("category").value;
- let box=document.getElementById("marketList");
- box.innerHTML=instruments[cat].map(a=>
- `<div class="asset">
- <div><b>${a}</b><div class="small">${cat}</div></div>
- <button class="btn secondary" onclick="selectInstrument('${a}')">Configure</button>
- </div>`).join("");
+ const cat=document.getElementById("category").value;
+ const box=document.getElementById("marketList");
+ box.innerHTML=instruments[cat].map(a=>`
+  <div class="asset">
+   <div><b>${a}</b><div class="small">${cat}</div></div>
+   <button class="btn secondary" onclick="selectInstrument('${a}')">Configure</button>
+  </div>`).join("");
 }
+
 function selectInstrument(a){
  selectedAsset=a;
- let c=configs[a]||{};
+ const c=configs[a]||{};
  document.getElementById("instrumentSettings").innerHTML=`
- <h2>${a} Settings</h2>
- <p>Independent configuration for this instrument.</p>
- <div class="field"><label>Timeframe</label>
- <select id="tf">
- ${["M5","M15","M30","H1","H4","D1"].map(t=>`<option ${c.tf===t?"selected":""}>${t}</option>`).join("")}
- </select></div>
- <div class="two">
- <div class="field"><label>ATR Period</label><input id="atrPeriod" type="number" value="${c.atrPeriod||14}"></div>
- <div class="field"><label>ATR Timeframe</label>
- <select id="atrTf">${["M5","M15","M30","H1","H4","D1"].map(t=>`<option ${c.atrTf===t?"selected":""}>${t}</option>`).join("")}</select></div>
- <div class="field"><label>SL Multiplier</label><input id="slMult" type="number" step=".1" value="${c.slMult||1.5}"></div>
- <div class="field"><label>TP Multiplier</label><input id="tpMult" type="number" step=".1" value="${c.tpMult||3}"></div>
- </div>
- <button class="btn" onclick="saveInstrument()">Save ${a} Settings</button>
- <button class="btn secondary" onclick="showPage('strategies')">Manage Strategies</button>`;
+  <h2>${a} Settings</h2>
+  <p>Independent configuration for this instrument.</p>
+  <div class="field"><label>Timeframe</label>
+   <select id="tf">${["M5","M15","M30","H1","H4","D1"].map(t=>
+    `<option ${c.tf===t?"selected":""}>${t}</option>`).join("")}</select>
+  </div>
+  <div class="two">
+   <div class="field"><label>ATR Period</label><input id="atrPeriod" type="number" min="1" value="${c.atrPeriod||14}"></div>
+   <div class="field"><label>ATR Timeframe</label>
+    <select id="atrTf">${["M5","M15","M30","H1","H4","D1"].map(t=>
+     `<option ${c.atrTf===t?"selected":""}>${t}</option>`).join("")}</select>
+   </div>
+   <div class="field"><label>SL Multiplier</label><input id="slMult" type="number" min=".1" step=".1" value="${c.slMult||1.5}"></div>
+   <div class="field"><label>TP Multiplier</label><input id="tpMult" type="number" min=".1" step=".1" value="${c.tpMult||3}"></div>
+  </div>
+  <button class="btn" onclick="saveInstrument()">Save ${a} Settings</button>
+  <button class="btn secondary" onclick="showPage('strategies')">Manage Strategies</button>`;
 }
+
 function saveInstrument(){
- let a=selectedAsset;
- configs[a]={...configs[a],
- tf:document.getElementById("tf").value,
- atrPeriod:+document.getElementById("atrPeriod").value,
- atrTf:document.getElementById("atrTf").value,
- slMult:+document.getElementById("slMult").value,
- tpMult:+document.getElementById("tpMult").value
+ const period=Number(document.getElementById("atrPeriod").value);
+ const sl=Number(document.getElementById("slMult").value);
+ const tp=Number(document.getElementById("tpMult").value);
+ if(!Number.isInteger(period)||period<1||sl<=0||tp<=0){
+  alert("Enter valid ATR settings.");return;
+ }
+ configs[selectedAsset]={
+  ...configs[selectedAsset],
+  tf:document.getElementById("tf").value,
+  atrPeriod:period,
+  atrTf:document.getElementById("atrTf").value,
+  slMult:sl,tpMult:tp
  };
- persist();
- alert(a+" settings saved on this device.");
+ saveAll();
+ alert(selectedAsset+" settings saved.");
 }
+
 function loadStrategyAssets(){
- let s=document.getElementById("strategyAsset");
- let previous=s.value;
+ const s=document.getElementById("strategyAsset");
+ const previous=s.value;
  s.innerHTML=allAssets().map(a=>`<option>${a}</option>`).join("");
  if(allAssets().includes(previous))s.value=previous;
  loadStrategies();
 }
+
 function loadStrategies(){
- let a=document.getElementById("strategyAsset").value;
- let selected=(configs[a]&&configs[a].strategies)||[];
+ const a=document.getElementById("strategyAsset").value;
+ const selected=(configs[a]&&configs[a].strategies)||[];
  document.getElementById("strategyOptions").innerHTML=
  strategies.map(st=>`
- <div class="switchrow">
- <span>${st}</span>
- <input class="check" type="checkbox" value="${st}" ${selected.includes(st)?"checked":""}>
- </div>`).join("");
+  <div class="switchrow">
+   <span>${st}</span>
+   <input class="check" type="checkbox" value="${st}" ${selected.includes(st)?"checked":""}>
+  </div>`).join("");
 }
+
 function saveStrategies(){
- let a=document.getElementById("strategyAsset").value;
- let selected=[...document.querySelectorAll("#strategyOptions input:checked")].map(x=>x.value);
+ const a=document.getElementById("strategyAsset").value;
+ const selected=[...document.querySelectorAll("#strategyOptions input:checked")].map(x=>x.value);
  configs[a]={...configs[a],strategies:selected};
- persist();updateCount();
+ saveAll();updateCount();
  alert("Strategies saved for "+a);
 }
+
 function updateCount(){
- let count=Object.values(configs).reduce((n,c)=>n+(c.strategies||[]).length,0);
+ const count=Object.values(configs).reduce((n,c)=>n+(c.strategies||[]).length,0);
  document.getElementById("strategyCount").textContent=count;
 }
+
 function saveNotifications(){
- let settings={
- individual:document.getElementById("individual").checked,
- combined:document.getElementById("combined").checked,
- confirmation:document.getElementById("confirmation").value
+ notifications={
+  individual:document.getElementById("individual").checked,
+  combined:document.getElementById("combined").checked,
+  confirmation:document.getElementById("confirmation").value
  };
- localStorage.setItem("sunofxNotifications",JSON.stringify(settings));
- alert("Notification preferences saved on this device.");
+ saveAll();
+ alert("Notification preferences saved.");
 }
+
 function loadNotifications(){
- let s=JSON.parse(localStorage.getItem("sunofxNotifications")||"{}");
- if(s.individual!==undefined)document.getElementById("individual").checked=s.individual;
- if(s.combined!==undefined)document.getElementById("combined").checked=s.combined;
- if(s.confirmation)document.getElementById("confirmation").value=s.confirmation;
+ document.getElementById("individual").checked=notifications.individual!==false;
+ document.getElementById("combined").checked=notifications.combined!==false;
+ document.getElementById("confirmation").value=notifications.confirmation||"all";
 }
+
 function loadPaperAssets(){
- document.getElementById("paperAsset").innerHTML=allAssets().map(a=>`<option>${a}</option>`).join("");
+ document.getElementById("paperAsset").innerHTML=
+  allAssets().map(a=>`<option>${a}</option>`).join("");
 }
+
 function addPaperTrade(){
- let asset=document.getElementById("paperAsset").value;
- let direction=document.getElementById("direction").value;
- let entry=+document.getElementById("entry").value;
- let sl=+document.getElementById("sl").value;
- let tp=+document.getElementById("tp").value;
- if(!entry||!sl||!tp){alert("Enter Entry, SL and TP.");return}
- if(direction==="BUY" && !(sl<entry && tp>entry)){
- alert("For BUY: SL must be below entry and TP above entry.");return;
+ const asset=document.getElementById("paperAsset").value;
+ const direction=document.getElementById("direction").value;
+ const entry=Number(document.getElementById("entry").value);
+ const sl=Number(document.getElementById("sl").value);
+ const tp=Number(document.getElementById("tp").value);
+
+ if(!Number.isFinite(entry)||!Number.isFinite(sl)||!Number.isFinite(tp)||entry<=0||sl<=0||tp<=0){
+  alert("Enter valid Entry, SL and TP prices.");return;
  }
- if(direction==="SELL" && !(sl>entry && tp<entry)){
- alert("For SELL: SL must be above entry and TP below entry.");return;
+ if(direction==="BUY"&&!(sl<entry&&tp>entry)){
+  alert("For BUY: SL must be below entry and TP above entry.");return;
  }
+ if(direction==="SELL"&&!(sl>entry&&tp<entry)){
+  alert("For SELL: SL must be above entry and TP below entry.");return;
+ }
+
  trades.push({asset,direction,entry,sl,tp,id:Date.now()});
- localStorage.setItem("sunofxPaper",JSON.stringify(trades));
+ saveAll();
  ["entry","sl","tp"].forEach(id=>document.getElementById(id).value="");
  renderPaper();
 }
+
 function renderPaper(){
- let box=document.getElementById("paperList");
+ const box=document.getElementById("paperList");
  document.getElementById("openCount").textContent=trades.length;
- if(!trades.length){box.innerHTML="No paper trades yet.";box.className="empty";return}
+ if(!trades.length){box.innerHTML="No paper trades yet.";box.className="empty";return;}
  box.className="scroll";
- box.innerHTML=`<table class="table"><tr><th>Asset</th><th>Side</th><th>Entry</th><th>SL</th><th>TP</th><th></th></tr>
- ${trades.map(t=>`<tr><td>${t.asset}</td><td>${t.direction}</td><td>${t.entry}</td><td>${t.sl}</td><td>${t.tp}</td><td><button class="btn danger" onclick="removeTrade(${t.id})">Close</button></td></tr>`).join("")}</table>`;
+ box.innerHTML=`<table class="table">
+ <tr><th>Asset</th><th>Side</th><th>Entry</th><th>SL</th><th>TP</th><th></th></tr>
+ ${trades.map(t=>`<tr>
+ <td>${t.asset}</td><td>${t.direction}</td><td>${t.entry}</td>
+ <td>${t.sl}</td><td>${t.tp}</td>
+ <td><button class="btn danger" onclick="removeTrade(${t.id})">Close</button></td>
+ </tr>`).join("")}</table>`;
 }
+
 function removeTrade(id){
  trades=trades.filter(t=>t.id!==id);
- localStorage.setItem("sunofxPaper",JSON.stringify(trades));
+ saveAll();renderPaper();
+}
+
+async function resetDemo(){
+ if(!confirm("Delete this account's SUNOFX settings and paper trades from this device and cloud?"))return;
+ configs={};trades=[];
+ notifications={individual:true,combined:true,confirmation:"all"};
+ saveLocalData();
+ if(cloudReady){
+  try{
+   await userDataRef().set({
+    configs:{},trades:[],notifications,
+    updatedAt:firebase.firestore.FieldValue.serverTimestamp()
+   });
+  }catch(error){alert("Cloud reset failed: "+error.message);return;}
+ }
+ refreshApp();
+ alert("Your account's demo data has been reset.");
+}
+
+function refreshApp(){
+ updateCount();
+ loadNotifications();
+ loadPaperAssets();
+ loadStrategyAssets();
+ renderMarkets();
  renderPaper();
 }
-function persist(){localStorage.setItem("sunofxConfigs",JSON.stringify(configs));}
-function resetDemo(){
- if(confirm("Delete local SUNOFX demo settings and paper trades?")){
- localStorage.removeItem("sunofxConfigs");
- localStorage.removeItem("sunofxPaper");
- localStorage.removeItem("sunofxNotifications");
- location.reload();
- }
+
+// INITIALIZE FIREBASE
+try{
+ firebase.initializeApp(firebaseConfig);
+ auth=firebase.auth();
+ db=firebase.firestore();
+
+ auth.setPersistence(firebase.auth.Auth.Persistence.LOCAL)
+ .catch(error=>console.error("Persistence error:",error));
+
+ auth.onAuthStateChanged(async user=>{
+  currentUser=user;
+  if(user){
+   document.getElementById("authScreen").style.display="none";
+   document.getElementById("mainApp").style.display="block";
+   document.getElementById("userEmail").textContent=user.email||"Google account";
+   document.getElementById("settingsEmail").textContent=user.email||"Google account";
+   await loadCloudData();
+  }else{
+   currentUser=null;
+   cloudReady=false;
+   document.getElementById("mainApp").style.display="none";
+   document.getElementById("authScreen").style.display="flex";
+  }
+ });
+}catch(error){
+ console.error(error);
+ showAuthMessage("Firebase could not initialize. Check your internet and Firebase configuration.");
 }
-renderMarkets();
-loadStrategyAssets();
-loadPaperAssets();
-loadNotifications();
-updateCount();
-renderPaper();
 </script>
 </body>
 </html>
